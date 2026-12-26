@@ -10,6 +10,16 @@ Press **Enter** to copy the answer.
 
 ![Hero](assets/hero.png)
 
+## Screenshots
+
+| Basic math | Finance | Units | Currency |
+| --- | --- | --- | --- |
+| ![Basic math](assets/basic-math.png) | ![Finance](assets/finance.png) | ![Units](assets/units.png) | ![Currency](assets/currency.png) |
+
+| Time zones | Dates | History | Search |
+| --- | --- | --- | --- |
+| ![Time zones](assets/time-zones.png) | ![Dates](assets/dates.png) | ![History](assets/history.png) | ![Search](assets/search.png) |
+
 ## Requirements
 
 - Omarchy 4 or newer.
