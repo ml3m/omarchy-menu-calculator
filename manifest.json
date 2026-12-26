@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "ml3m.menu",
+  "name": "Omarchy Menu + Calculator",
+  "version": "1.0.0",
+  "author": "ml3m",
+  "description": "Omarchy command menu with a Raycast-style live calculator in the search bar",
+  "kinds": [
+    "menu",
+    "bar-widget"
+  ],
+  "keepLoaded": true,
+  "entryPoints": {
+    "menu": "Menu.qml",
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Omarchy Menu + Calculator",
+    "description": "Launches the Omarchy menu with the search-bar calculator",
+    "category": "Compositor",
+    "allowMultiple": false
+  },
+  "omarchy": {
+    "clonedFrom": "omarchy.menu"
+  }
+}
