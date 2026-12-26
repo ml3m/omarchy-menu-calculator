@@ -8,7 +8,7 @@ A Raycast-style calculator built into the Super+Space Omarchy menu.
 Type an expression and the answer appears live as the first result row.  
 Press **Enter** to copy the answer.
 
-![Showcase](assets/showcase.png)
+![Hero](assets/hero.png)
 
 ## Requirements
 
